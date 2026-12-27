@@ -1,0 +1,65 @@
+name: Report a problem
+description: The conversion stopped, or the game crashed, froze, looks or sounds wrong on the Vita.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Crash reports, logs, screenshots and photos are all welcome. **This will be visible to everyone**: your words, the report and the pictures. Look through them first, and attach only pictures you want to show.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - On the computer, in Shepherd Repack
+        - On the Vita, the game crashed or froze
+        - On the Vita, something looks or sounds wrong
+        - On the Vita, too slow
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you do just before?
+      placeholder: "For example: I beat the boss of Darkwood, went home, and the game closed."
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: The report from the app
+      description: |
+        In Shepherd Repack, click "Report a problem" at the bottom, then "Save the report". If it happened on the Vita, connect the Vita and save the report before you start the game again: the next start writes over the game's longest log, and only the last two starts are kept at all.
+        Drag the text file into this box. Your name, account and addresses are taken out; a name you typed in the game may still be in it.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Screenshots or photos
+      description: Drag them into this box. Photos from a phone can contain the place where they were taken; a screenshot of the photo doesn't.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: At the bottom of the Shepherd Repack window, or on the Vita under Settings, PS Vita, About.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: vita
+    attributes:
+      label: Your Vita
+      options:
+        - PS Vita 1000 (OLED)
+        - PS Vita 2000 (Slim)
+        - PlayStation TV
+        - It happened on the computer
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - label: I attached no game files and no .psp2dmp file. Both contain parts of the game.
+          required: true

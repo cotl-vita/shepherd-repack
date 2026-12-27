@@ -1,0 +1,51 @@
+# Shepherd Repack: play your own Cult of the Lamb on a PS Vita
+
+You own Cult of the Lamb on Steam. This app turns your copy into a version for your PS Vita. It runs on your Mac, works from the files you already have, and has no game files in it.
+
+**[Download for Mac](https://github.com/cotl-vita/shepherd-repack/releases/download/v1.0/Shepherd-Repack-Mac.zip)**, version 1.0, 101 MB  
+Checksum (SHA-256): `a51caa586feebcd8da49e5c2594952e9ea2f52175010810228d4fddcca310ed8`
+
+This first version is out so that people can test it. Please [tell us what goes wrong](https://github.com/cotl-vita/shepherd-repack/issues/new?template=problem.yml).
+
+## What you need
+- A Mac with Apple silicon (M1 or newer) and macOS 14 or newer. So far it was only tried on one Mac, with macOS 27.
+- Cult of the Lamb from Steam, up to date, on the Steam account that bought it
+- A PS Vita with custom firmware (HENkaku or Ensō) and VitaShell. Tried on a PS Vita 2000 with 3.65.
+- The file `libshacccg.suprx` on the Vita, in `ur0:data`. It is Sony's shader compiler, so we can't give it to you. If you have played other homebrew ports, it is probably there already. The usual way to get it is the free homebrew app ShaRKBR33D: install it with VitaShell, start it once, and it puts the file in the right place.
+- 5.5 GB free on the Mac and 2 GB on the Vita's card
+- 8 GB of memory in the Mac. It wasn't tried on a Mac with so little yet; the biggest step takes about 4 GB, so close other big programs.
+- A USB cable and some time: the conversion took about 25 minutes on a Mac with an M4 Pro, and takes longer on a smaller one. You can keep using your Mac.
+
+## How it works
+1. Unpack the download and open the app. It isn't registered with Apple, so the first time macOS says it can't check it. Open System Settings, Privacy & Security, scroll down and click **Open Anyway**. You do this once. The app then finds your game by itself.
+2. Open Steam once, so the app can see that you own the game. It never asks for a password.
+3. Click **Convert**. You can stop at any time and go on later. Your Vita can stay unplugged until step 4.
+4. Connect the Vita with VitaShell (START, USB). Then choose one way:
+   - Click **Copy to Vita**. The app copies everything and checks every file. This is the way we recommend, and the only one for updates.
+   - Or copy it yourself, **the first time only**: click **Copy it myself…** and drag the folders `shepherd` and `shepherd-repack` into the `data` folder on the Vita's card. When the Finder is done, click **Check my copy** in the app. If the Finder asks to replace something, click **Stop** and use **Copy to Vita** instead: "Replace" would delete your saves on the Vita.
+5. Eject the Vita. In VitaShell open `ux0:data/shepherd-repack/` and install `CultOfTheLamb.vpk`.
+
+The first start on the Vita takes longer and restarts once: it prepares its graphics.
+
+## Good to know
+- This version has the base game, without the paid expansions. On a real Vita we have tried the base, Darkwood and one boss fight so far; the other areas only on a Mac and in an emulator.
+- It is slow, and loading takes long. Measured on one Vita with a small, early save: 11 to 12 frames a second in the base, about 12 to 13 in most of Darkwood with pauses at some doors, just under 10 in a boss fight, and 1 and a half to 2 and a half minutes for each big load. That Vita had all five plugins from the list below and a few others. Without them it may be slower: we haven't run the game on a real Vita without them, and we haven't measured what any single one does for the frame rate.
+- **Start a new game or use an early save for now.** We don't recommend a save that is far along yet: a big base will probably be much slower, and the Vita's memory gets a lot tighter. This hasn't been measured on a real Vita.
+- Updates are small. Keep the app's folder, and it converts and copies only what changed.
+- **Saves between Steam and the Vita: not confirmed yet.** Nothing syncs by itself, and Steam Cloud doesn't reach the Vita: you copy each save by hand, with a click each time. The app has buttons for it and backs up both sides first, but we haven't tried it with the real game. Keep your own copy of your saves before you use it.
+- Something went wrong? **Report a problem** writes one text file; your name, account and addresses are taken out. If the game crashed on the Vita, save the report before you start the game again. You read it first and put it on our problem page yourself. **Everything on that page is visible to everyone**: your words, the report and your pictures.
+
+## Optional plugins
+Recommended, but not required. We don't include or host these plugins; they are other people's work. In an emulator, the game ran the same route without DMR.
+
+- **CapUnlocker** opens the Vita's fourth processor core. The game uses it for loading in the background.
+- **DMR** (by GrapheneCt) gives the game up to 16 MB more memory. **Only for firmware 3.65**: don't use it on 3.60, its change would hit the wrong place there.
+- **NoPowerLimits** lifts the Vita's power limits. We haven't measured what it does for this game.
+- **Turbo Storage** makes reading from the card faster: about 11 % in an earlier test on our Vita.
+- **PSVshellPlus** lets you set the clocks by hand. You don't need it for this game, which sets 444 MHz by itself.
+
+## What the app does not do
+The conversion needs no internet connection. When the app starts, it asks one page for the newest version number of itself; you can switch that off under "Show details". It sends nothing about you or your game, and it changes nothing in your game's folder.
+
+## Open-source parts
+Shepherd Repack uses other people's work: GNU binutils (GPL 3), x264 (GPL 2 or later), vitaGL and vitaShaRK (LGPL 3), pthread-embedded (LGPL 2.1), libelf (LGPL), .NET and Mono (MIT), Mono.Cecil (MIT), zstd and lz4 (BSD), Box2D, crunch and zlib (zlib licence), and tools and headers of vitasdk (MIT). The licence texts are inside the app. The sources of all GPL and LGPL parts, with our changes, are in the file `shepherd-repack-sources.tar.gz` next to the download. You may exchange the LGPL parts: they are in the app's folder `kit/parts`, and the app links the Vita program on your own computer.

@@ -1,0 +1,23 @@
+# Makes the release as a DRAFT that nobody else can see, with the notes from release-notes.md. Its author is then "github-actions".
+# Afterwards, by hand: open the draft, drag in the files, check them, press "Publish release".
+name: Prepare a release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version, for example 1.0"
+        required: true
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          case "$VERSION" in ""|*[!0-9.]*) echo "a version is numbers and dots only"; exit 1;; esac
+          gh release create "v$VERSION" --draft --title "Shepherd Repack $VERSION" --notes-file release-notes.md
