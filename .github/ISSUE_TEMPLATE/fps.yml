@@ -1,0 +1,81 @@
+name: Report your FPS
+description: How fast an area runs on your Vita. Also when everything works fine.
+title: "FPS: "
+labels: ["fps"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Your number goes into the table on the front page. To see the fps in the game, turn on **Performance Overlay** under Settings, PS Vita. **This will be visible to everyone.** One area per report, please.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area?
+      options:
+        - Title and main menu
+        - Opening fights
+        - Base, early save
+        - Base, far-along save
+        - Darkwood
+        - Anura
+        - Anchordeep
+        - Silk Cradle
+        - Final fight
+        - Pilgrim's Passage
+        - Spore Grotto
+        - Smuggler's Sanctuary
+        - Lonely Shack
+        - Midas's Cave
+        - Somewhere else
+    validations:
+      required: true
+  - type: input
+    id: fps
+    attributes:
+      label: What fps did you see most of the time?
+      placeholder: "For example: 9 to 11, and 7 in the boss fight"
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it go?
+      options:
+        - It worked
+        - It worked, with problems
+        - It crashed or got stuck
+    validations:
+      required: true
+  - type: dropdown
+    id: vita
+    attributes:
+      label: Your Vita
+      options:
+        - PS Vita 1000 (OLED)
+        - PS Vita 2000 (Slim)
+        - PlayStation TV
+    validations:
+      required: true
+  - type: checkboxes
+    id: plugins
+    attributes:
+      label: Which of these plugins were on?
+      options:
+        - label: CapUnlocker
+        - label: DMR
+        - label: NoPowerLimits
+        - label: Turbo Storage
+        - label: PSVshellPlus
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: On the Vita under Settings, PS Vita, About.
+      placeholder: "1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: For example the day in your save, how many followers you have, the clock speed, or a photo. For a crash, please use "Report a problem" too, so we get the log. Attach no game files and no .psp2dmp file.

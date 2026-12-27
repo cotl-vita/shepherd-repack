@@ -42,5 +42,6 @@ We don't include or host these plugins; they are other people's work.
 - The ring on the ground can be drawn in front of the Lamb.
 - The teleporter's disc doesn't look quite like the original.
 - Woolhaven shows "Not Yet Available".
+- Purgatory, which opens after the final fight, isn't in this version yet.
 - Copies borrowed through Steam Families don't work yet.
 - When Steam updates the game, wait for the next version of this app. It tells you.

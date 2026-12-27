@@ -7,6 +7,27 @@ Checksum (SHA-256): `a51caa586feebcd8da49e5c2594952e9ea2f52175010810228d4fddcca3
 
 This first version is out so that people can test it. Please [tell us what goes wrong](https://github.com/cotl-vita/shepherd-repack/issues/new?template=problem.yml).
 
+## FPS by area
+Real Vita numbers only, with version 1.0. **Areas marked ⚪ haven't been tried on a real Vita with this version yet, so that is where your numbers help most.** [Report your FPS](https://github.com/cotl-vita/shepherd-repack/issues/new?template=fps.yml), also when everything runs fine. [All FPS reports](https://github.com/cotl-vita/shepherd-repack/issues?q=is%3Aissue+label%3Afps)
+
+| Area | Our Vita | Player reports | Status |
+|---|---|---|---|
+| Title and main menu | not measured | none yet | ✅ Works |
+| Opening fights | not tested yet | none yet | ⚪ Needs testing |
+| Base, early save | **11 to 12 fps** | none yet | ✅ Works |
+| Base, far-along save | not tested yet | none yet | ⚪ Needs testing |
+| Darkwood | **12 to 13 fps**, pauses at some doors | none yet | ✅ Works |
+| Darkwood, one boss fight | **just under 10 fps** | none yet | ✅ Works |
+| Anura | not tested yet | none yet | ⚪ Needs testing |
+| Anchordeep | not tested yet | none yet | ⚪ Needs testing |
+| Silk Cradle | not tested yet | none yet | ⚪ Needs testing |
+| Final fight | not tested yet | none yet | ⚪ Needs testing |
+| Smaller places: Pilgrim's Passage, Spore Grotto, Smuggler's Sanctuary, Lonely Shack, Midas's Cave | not tested yet | none yet | ⚪ Needs testing |
+
+✅ Works · 🟡 Plays, with problems · 🔴 Crashes or gets stuck · ⚪ Needs testing
+
+Our Vita is a PS Vita 2000 with 3.65 at 444 MHz, with all five plugins from the list below and a few others. The table is updated by hand, so a new report takes a while to show up here.
+
 ## What you need
 - A Mac with Apple silicon (M1 or newer) and macOS 14 or newer. So far it was only tried on one Mac, with macOS 27.
 - Cult of the Lamb from Steam, up to date, on the Steam account that bought it
