@@ -3,7 +3,7 @@
 You own Cult of the Lamb on Steam. This app turns your copy into a version for your PS Vita. It runs on your Mac, works from the files you already have, and has no game files in it.
 
 **[Download for Mac](https://github.com/cotl-vita/shepherd-repack/releases/download/v1.0/Shepherd-Repack-Mac.zip)**, version 1.0, 101 MB  
-Checksum (SHA-256): `a51caa586feebcd8da49e5c2594952e9ea2f52175010810228d4fddcca310ed8`
+Checksum (SHA-256): `b9069c025ae70ffef71c9e73fbf3e75768cf75e4e4630a47235321c1d20a1116`
 
 This first version is out so that people can test it. Please [tell us what goes wrong](https://github.com/cotl-vita/shepherd-repack/issues/new?template=problem.yml).
 
@@ -39,7 +39,7 @@ Our Vita is a PS Vita 2000 with 3.65 at 444 MHz, with all five plugins from the 
 
 ## How it works
 1. Unpack the download and open the app. It isn't registered with Apple, so the first time macOS says it can't check it. Open System Settings, Privacy & Security, scroll down and click **Open Anyway**. You do this once. The app then finds your game by itself.
-2. Open Steam once, so the app can see that you own the game. It never asks for a password.
+2. Open the Steam app and sign in with the account that owns the game. Leave it open while the conversion starts. You never sign in inside Shepherd Repack, and it never asks for a password.
 3. Click **Convert**. You can stop at any time and go on later. Your Vita can stay unplugged until step 4.
 4. Connect the Vita with VitaShell (START, USB). Then choose one way:
    - Click **Copy to Vita**. The app copies everything and checks every file. This is the way we recommend, and the only one for updates.
