@@ -3,7 +3,7 @@
 You own Cult of the Lamb on Steam. This app turns your copy into a version for your PS Vita. It runs on your Mac, works from the files you already have, and has no game files in it.
 
 **[Download for Mac](https://github.com/cotl-vita/shepherd-repack/releases/download/v1.0/Shepherd-Repack-Mac.zip)**, version 1.0, 101 MB  
-Checksum (SHA-256): `b9069c025ae70ffef71c9e73fbf3e75768cf75e4e4630a47235321c1d20a1116`
+Checksum (SHA-256): `215f0e4369eb705f950ba7cc08d3cc283f4c7b2088a503b22df300755b8cdbc9`
 
 This first version is out so that people can test it. Please [tell us what goes wrong](https://github.com/cotl-vita/shepherd-repack/issues/new?template=problem.yml).
 
