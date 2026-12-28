@@ -61,7 +61,7 @@ Recommended, but not required. We don't include or host these plugins; they are 
 
 - **CapUnlocker** opens the Vita's fourth processor core. The game uses it for loading in the background.
 - **DMR** (by GrapheneCt) gives the game up to 16 MB more memory. **Only for firmware 3.65**: don't use it on 3.60, its change would hit the wrong place there.
-- **NoPowerLimits** lifts the Vita's power limits. We haven't measured what it does for this game.
+- **NoPowerLimits** lets a game use the Vita's high-power graphics mode with Wi-Fi on and the screen at full brightness. This game doesn't ask for that mode, so the plugin probably makes no difference here. We haven't measured it.
 - **Turbo Storage** makes reading from the card faster: about 11 % in an earlier test on our Vita.
 - **PSVshellPlus** lets you set the clocks by hand. You don't need it for this game, which sets 444 MHz by itself.
 
