@@ -17,7 +17,7 @@ It runs on Macs with Apple chips. Windows and Linux are next.
 
 **What was tried**
 - With our test version of 26 December on a Mac: a base on day 60, the world map, doors, a new follower, the upgrade tree, twelve rituals and a game for two, all without a hang.
-- On a real Vita (PCH-2000, 3.65): one automatic test run of 18 minutes on 27 December with a small, early save: the base, Darkwood with its rooms, a boss fight and back to the base. No crash and no freeze. The other areas were only tried on a Mac and in an emulator, so that is where we need your reports most.
+- On a real Vita (PCH-2000, 3.65): one automatic test run of 18 minutes on 27 December with a small, early save: the base, Darkwood with its rooms, a boss fight and back to the base. No crash and no freeze. The game made by this app was then played by hand on the same Vita, from the title to the base and about 7 minutes there: no crash. The other areas were only tried on a Mac and in an emulator, so that is where we need your reports most.
 
 **Optional plugins: recommended, but not required**
 
@@ -36,7 +36,7 @@ We don't include or host these plugins; they are other people's work.
   - Base: between 11 and 12 frames a second.
   - Darkwood: about 12 to 13 in most frames, with pauses of several seconds at some doors (the longest was almost 10 seconds).
   - Boss fight: just under 10.
-- Loading takes long: about 1 minute 45 seconds from the start to the main menu, 2 and a half minutes from there to the base, about 1 and a half minutes to Darkwood, and more than 2 minutes back to the base.
+- Loading takes long: 1 and a half to 1 and three quarter minutes from the start to the main menu, 2 and a half minutes from there to the base, about 1 and a half minutes to Darkwood, and more than 2 minutes back to the base.
 - The very first start prepares the graphics and then restarts the game once by itself. That is normal.
 - Followers look soft when the camera is close.
 - The ring on the ground can be drawn in front of the Lamb.
