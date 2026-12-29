@@ -12,12 +12,12 @@ Real Vita numbers only, with version 1.0. **Areas marked ⚪ haven't been tried 
 
 | Area | Our Vita | Player reports | Status |
 |---|---|---|---|
-| Title and main menu | **about 16 fps**, an update will speed it up | none yet | ✅ Works |
+| Title and main menu | **about 16 fps** at 500 MHz, an update will speed it up | none yet | ✅ Works |
 | Opening fights | not tested yet | none yet | ⚪ Needs testing |
-| Base, early save | **11 to 14 fps** | none yet | ✅ Works |
+| Base, early save | **11 to 12 fps** at 444 MHz, **about 14** at 500 MHz | none yet | ✅ Works |
 | Base, far-along save | not tested yet | none yet | ⚪ Needs testing |
-| Darkwood | **12 to 13 fps**, pauses at some doors | none yet | ✅ Works |
-| Darkwood, one boss fight | **just under 10 fps** | none yet | ✅ Works |
+| Darkwood | **12 to 13 fps** at 444 MHz, pauses at some doors | none yet | ✅ Works |
+| Darkwood, one boss fight | **just under 10 fps** at 444 MHz | none yet | ✅ Works |
 | Anura | not tested yet | none yet | ⚪ Needs testing |
 | Anchordeep | not tested yet | none yet | ⚪ Needs testing |
 | Silk Cradle | not tested yet | none yet | ⚪ Needs testing |
@@ -26,7 +26,7 @@ Real Vita numbers only, with version 1.0. **Areas marked ⚪ haven't been tried 
 
 ✅ Works · 🟡 Plays, with problems · 🔴 Crashes or gets stuck · ⚪ Needs testing
 
-Our Vita is a PS Vita 2000 with 3.65 at 444 MHz, with all five plugins from the list below and a few others. The table is updated by hand, so a new report takes a while to show up here.
+Our Vita is a PS Vita 2000 with 3.65, with all five plugins from the list below and a few others. The game sets 444 MHz by itself. For the 500 MHz numbers, the clock was set higher with a plugin. The table is updated by hand, so a new report takes a while to show up here.
 
 ## What you need
 - A Mac with Apple silicon (M1 or newer) and macOS 14 or newer. So far it was only tried on one Mac, with macOS 27.
@@ -50,7 +50,7 @@ The first start on the Vita takes longer and restarts once: it prepares its grap
 
 ## Good to know
 - This version has the base game, without the paid expansions. On a real Vita we have tried the base, Darkwood and one boss fight so far; the other areas only on a Mac and in an emulator.
-- It is slow, and loading takes long. Measured on one Vita with a small, early save: 11 to 14 frames a second in the base, about 16 on the title screen, about 12 to 13 in most of Darkwood with pauses at some doors, just under 10 in a boss fight, and 1 and a half to 2 and a half minutes for each big load. That Vita had all five plugins from the list below and a few others. Without them it may be slower: we haven't run the game on a real Vita without them, and we haven't measured what any single one does for the frame rate.
+- It is slow, and loading takes long. Measured on one Vita with a small, early save: at 444 MHz, 11 to 12 frames a second in the base, about 12 to 13 in most of Darkwood with pauses at some doors, and just under 10 in a boss fight; at 500 MHz, about 14 in the base and about 16 on the title screen. Each big load takes 1 and a half to 2 and a half minutes. That Vita had all five plugins from the list below and a few others. Without them it may be slower: we haven't run the game on a real Vita without them, and we haven't measured what any single one does for the frame rate.
 - **Start a new game or use an early save for now.** We don't recommend a save that is far along yet: a big base will probably be much slower, and the Vita's memory gets a lot tighter. This hasn't been measured on a real Vita.
 - Updates are small. Keep the app's folder, and it converts and copies only what changed.
 - **Saves between Steam and the Vita: not confirmed yet.** Nothing syncs by itself, and Steam Cloud doesn't reach the Vita: you copy each save by hand, with a click each time. The app has buttons for it and backs up both sides first, but we haven't tried it with the real game. Keep your own copy of your saves before you use it.

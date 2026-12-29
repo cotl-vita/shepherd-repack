@@ -36,7 +36,8 @@ We don't include or host these plugins; they are other people's work.
   - Base: between 11 and 12 frames a second.
   - Darkwood: about 12 to 13 in most frames, with pauses of several seconds at some doors (the longest was almost 10 seconds).
   - Boss fight: just under 10.
-- Loading takes long: 1 and a half to 1 and three quarter minutes from the start to the main menu, 2 and a half minutes from there to the base, about 1 and a half minutes to Darkwood, and more than 2 minutes back to the base.
+  - The run played by hand was at 500 MHz, set higher with a plugin: about 14 in the base, and about 16 on the title screen, which an update will speed up.
+- Loading takes long: about 1 and three quarter minutes from the start to the main menu (1 and a half at 500 MHz), 2 and a half minutes from there to the base, about 1 and a half minutes to Darkwood, and more than 2 minutes back to the base.
 - The very first start prepares the graphics and then restarts the game once by itself. That is normal.
 - Followers look soft when the camera is close.
 - The ring on the ground can be drawn in front of the Lamb.
