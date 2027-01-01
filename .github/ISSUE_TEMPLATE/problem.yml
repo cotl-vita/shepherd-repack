@@ -5,6 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Version 1.0 doesn't work with the game update of 28 December 2026.** If you still have 1.0, get [the newest version](https://github.com/cotl-vita/shepherd-repack/releases/latest) first.
+
         Thank you for testing. Crash reports, logs, screenshots and photos are all welcome. **This will be visible to everyone**: your words, the report and the pictures. Look through them first, and attach only pictures you want to show.
   - type: dropdown
     id: where
@@ -16,6 +18,26 @@ body:
         - On the Vita, something looks or sounds wrong
         - On the Vita, too slow
         - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your computer
+      options:
+        - Mac
+        - Windows 11
+        - Windows 10
+        - Linux
+        - Steam Deck
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: Which version of it?
+      description: "Mac: Apple menu, About This Mac. Windows: Settings, System, About. Linux: the name and number of your distribution, your graphics card, and whether Steam is a package, a Flatpak or a Snap."
+      placeholder: "For example: Windows 11 24H2, or Ubuntu 24.04 with a Radeon RX 6600, Steam as a Flatpak"
     validations:
       required: true
   - type: textarea
@@ -31,7 +53,8 @@ body:
       label: The report from the app
       description: |
         In Shepherd Repack, click "Report a problem" at the bottom, then "Save the report". If it happened on the Vita, connect the Vita and save the report before you start the game again: the next start writes over the game's longest log, and only the last two starts are kept at all.
-        Drag the text file into this box. Your name, account and addresses are taken out; a name you typed in the game may still be in it.
+        Drag the text file into this box. It has the app's log in it. Your name, account and addresses are taken out; a name you typed in the game may still be in it.
+        Does the app not open at all? Then its own short log helps: on Windows `%APPDATA%\Shepherd Repack\window.txt` (paste that into the File Explorer's address line), on Linux `~/.config/Shepherd Repack/window.txt`. Nothing is taken out of that one, so look through it first.
   - type: textarea
     id: pictures
     attributes:
@@ -42,7 +65,7 @@ body:
     attributes:
       label: Version
       description: At the bottom of the Shepherd Repack window, or on the Vita under Settings, PS Vita, About.
-      placeholder: "1.0"
+      placeholder: "1.1"
     validations:
       required: true
   - type: dropdown
